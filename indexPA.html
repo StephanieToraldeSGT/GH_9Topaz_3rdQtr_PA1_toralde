@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial-scale=1.8">
+    <title>Participation Activity 1</title>
+</head>
+<style>
+    body {
+        background: #ffffff url(https://cdn.pixabay.com/photo/2014/06/28/12/35/books-378903_1280.jpg) center center/cover no-repeat local;
+    }
+
+    h1 {
+        text-align: center;
+        background-color: #b6a886;
+    }
+
+    .my-box {
+        width: 150px;
+        height: 67px;
+        padding: 20px;
+        margin: 10px auto;
+        background-color: #ffffff;
+        border: 10px double #b6a886;
+        border-radius: 8px;
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
+        text-align: center;
+    }
+</style>
+
+<body>
+    <h1 style="font-family: Georgia, 'Times New Roman', Times, serif;">Ouote of the Day!</h1>
+    <div class="my-box">
+        <div id="output" style="color: rgb(74, 60, 39);font-size: larger;"></div>
+        <div id="output2" style="color: rgb(74, 60, 39);font-size: larger;"></div>
+        <div id="output3" style="color: rgb(91, 83, 72);font-size: smaller;"></div>
+        <script>
+            let quote = 'Cogito ergo sum.'
+            let translation = ' (I think therefore I am.)' //string
+            let quoted = '- Rene Descartes'
+            document.getElementById('output').innerHTML = quote + translation; // concatenation
+            document.getElementById('output3').innerHTML = quoted
+        </script>
+    </div>
+</body>
+<html>
